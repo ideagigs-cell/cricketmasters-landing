@@ -1,44 +1,505 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ChessMasters.pro | Asset Management</title>
+
+    <title>CricketMasters.pro | Premium Digital Asset</title>
+
+    <meta name="description" content="CricketMasters.pro — A professional digital identity for the world of cricket. Explore this premium domain acquisition opportunity for cricket-related ventures.">
+
     <style>
-        body {
-            background-color: #0b0c10;
-            color: #c5c6c7;
-            font-family: 'Times New Roman', Times, serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
+        * {
             margin: 0;
-            padding: 20px;
-            text-align: center;
+            padding: 0;
+            box-sizing: border-box;
         }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #20252b;
+            line-height: 1.7;
+        }
+
         .container {
-            max-width: 600px;
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
         }
-        h1 {
-            color: #ffffff;
-            font-size: 2.5rem;
+
+        header {
+            padding: 85px 0 65px;
+            text-align: center;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .eyebrow {
+            color: #54816d;
+            font-size: 12px;
+            font-weight: 700;
             letter-spacing: 2px;
-            margin-bottom: 20px;
-            font-weight: 400;
+            text-transform: uppercase;
+            margin-bottom: 22px;
         }
-        p {
-            font-size: 1.1rem;
-            line-height: 1.8;
-            color: #86c232; /* Subtle corporate premium green accent */
-            font-style: italic;
+
+        h1 {
+            font-size: clamp(38px, 7vw, 58px);
+            letter-spacing: -2px;
+            line-height: 1.15;
+            margin-bottom: 15px;
+            color: #172b24;
+        }
+
+        .subtitle {
+            font-size: 21px;
+            color: #59635e;
+            margin-bottom: 24px;
+        }
+
+        .intro {
+            max-width: 720px;
+            margin: 0 auto;
+            font-size: 16px;
+            color: #606a65;
+        }
+
+        section {
+            padding: 65px 0;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .section-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #54816d;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        h2 {
+            font-size: 29px;
+            line-height: 1.3;
+            color: #172b24;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+
+        .section-intro {
+            max-width: 760px;
+            color: #606a65;
+            margin-bottom: 30px;
+        }
+
+        .applications {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 35px;
+        }
+
+        .application {
+            padding: 25px;
+            background: #f7f9f8;
+            border: 1px solid #e9eeeb;
+            border-radius: 6px;
+        }
+
+        .application:last-child {
+            grid-column: 1 / -1;
+        }
+
+        .application-number {
+            font-size: 12px;
+            font-weight: 700;
+            color: #54816d;
+            letter-spacing: 1px;
+            margin-bottom: 9px;
+        }
+
+        .application h3 {
+            font-size: 18px;
+            color: #203b30;
+            margin-bottom: 9px;
+        }
+
+        .application p {
+            font-size: 14px;
+            color: #626c66;
+        }
+
+        .positioning {
+            margin-top: 25px;
+            padding: 24px;
+            border-left: 3px solid #54816d;
+            background: #f7f9f8;
+            color: #59635e;
+        }
+
+        .price-section {
+            text-align: center;
+            background: #f7f9f8;
+            padding: 55px 25px;
+            border-radius: 6px;
+            margin: 65px auto;
+        }
+
+        .price-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.8px;
+            color: #54816d;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            font-size: 43px;
+            font-weight: 700;
+            color: #172b24;
+            letter-spacing: -1px;
+            margin-bottom: 8px;
+        }
+
+        .price-description {
+            color: #68736d;
+            font-size: 14px;
+        }
+
+        .cta {
+            text-align: center;
+            padding: 65px 20px 75px;
+        }
+
+        .cta h2 {
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            max-width: 650px;
+            margin: 0 auto 25px;
+            color: #606a65;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 14px 30px;
+            background: #284d3c;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: background 0.2s ease;
+        }
+
+        .button:hover {
+            background: #193728;
+        }
+
+        .contact-note {
+            font-size: 13px;
+            margin-top: 22px;
+            color: #78817b;
+        }
+
+        .disclaimer {
+            font-size: 12px;
+            color: #858d88;
+            line-height: 1.7;
+            padding: 25px 0;
+            border-top: 1px solid #eeeeee;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            color: #66716b;
+            font-size: 13px;
+        }
+
+        footer strong {
+            display: block;
+            color: #284d3c;
+            font-size: 15px;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                padding: 65px 0 50px;
+            }
+
+            section {
+                padding: 48px 0;
+            }
+
+            .applications {
+                grid-template-columns: 1fr;
+            }
+
+            .application:last-child {
+                grid-column: auto;
+            }
+
+            h2 {
+                font-size: 25px;
+            }
+
+            .price {
+                font-size: 36px;
+            }
         }
     </style>
 </head>
+
 <body>
+
+    <!-- HERO SECTION -->
+
+    <header>
+        <div class="container">
+
+            <div class="eyebrow">Premium Digital Asset</div>
+
+            <h1>CricketMasters.pro</h1>
+
+            <div class="subtitle">
+                A Professional Digital Identity for the World of Cricket
+            </div>
+
+            <p class="intro">
+                This distinctive domain offers a professional,
+                cricket-focused digital identity for ambitious
+                academies, coaching platforms, player development
+                ventures and technology-focused cricket businesses.
+            </p>
+
+        </div>
+    </header>
+
+
+    <!-- STRATEGIC APPLICATIONS -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-label">Commercial Potential</div>
+
+            <h2>One Professional Identity. Multiple Cricket Opportunities.</h2>
+
+            <p class="section-intro">
+                CricketMasters.pro combines a recognizable
+                industry identity with the flexibility to support
+                different business models across the cricket
+                ecosystem. Its potential extends beyond a single
+                service or market segment.
+            </p>
+
+            <div class="applications">
+
+                <div class="application">
+                    <div class="application-number">01</div>
+
+                    <h3>Professional Education</h3>
+
+                    <p>
+                        Coaching, specialist instruction,
+                        professional training and structured
+                        player development programmes.
+                    </p>
+                </div>
+
+
+                <div class="application">
+                    <div class="application-number">02</div>
+
+                    <h3>Online Cricket Academies</h3>
+
+                    <p>
+                        Digital academies, structured
+                        curriculums, coaching networks
+                        and player development platforms.
+                    </p>
+                </div>
+
+
+                <div class="application">
+                    <div class="application-number">03</div>
+
+                    <h3>Digital Infrastructure</h3>
+
+                    <p>
+                        Cricket courses, educational libraries,
+                        performance resources and specialist
+                        digital products.
+                    </p>
+                </div>
+
+
+                <div class="application">
+                    <div class="application-number">04</div>
+
+                    <h3>Community & Events</h3>
+
+                    <p>
+                        Cricket communities, tournament
+                        platforms, player networks, competitions
+                        and event-related services.
+                    </p>
+                </div>
+
+
+                <div class="application">
+                    <div class="application-number">05</div>
+
+                    <h3>Cricket Technology & AI</h3>
+
+                    <p>
+                        Cricket analytics, performance assessment,
+                        AI-assisted coaching and technology-enabled
+                        player development solutions.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="positioning">
+                <strong>A Foundation for Future Possibilities.</strong>
+                <br>
+                CricketMasters.pro provides a potential starting
+                point for establishing a focused cricket brand.
+                Its commercial value will ultimately depend on
+                the buyer's vision, execution and market response.
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ACQUISITION SECTION -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-label">The Acquisition Opportunity</div>
+
+            <h2>A Professional Cricket Identity. Ready for Its Next Opportunity.</h2>
+
+            <p class="section-intro">
+                Acquire a purpose-aligned digital address and
+                establish the foundation for your next cricket-related
+                venture. Whether you are building a specialist
+                coaching business, an online academy or a
+                technology-focused sports platform, this domain
+                offers a flexible industry identity.
+            </p>
+
+            <div class="positioning">
+                <strong>Acquisition Offering</strong>
+                <br><br>
+
+                CricketMasters.pro Domain Name
+                <br>
+                Accompanied by a comprehensive acquisition
+                portfolio outlining its brand positioning,
+                potential commercial applications and
+                value-optimization framework.
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PRICE SECTION -->
+
     <div class="container">
-        <h1>CHESSMASTERS.PRO</h1>
-        <p>This premium digital asset is currently reserved. For corporate acquisition inquiries, strategic partnerships, or verified institutional offers, please contact the portfolio administrator at: underlying-asset@yourmanagementemail.com.</p>
+
+        <div class="price-section">
+
+            <div class="price-label">
+                Reference Acquisition Price
+            </div>
+
+            <div class="price">US$1,399</div>
+
+            <div class="price-description">
+                CricketMasters.pro Domain Name
+                <br>
+                Including Acquisition Portfolio (PDF)
+            </div>
+
+        </div>
+
     </div>
+
+
+    <!-- CALL TO ACTION -->
+
+    <div class="cta">
+        <div class="container">
+
+            <div class="section-label">Acquisition Inquiry</div>
+
+            <h2>Interested in Acquiring CricketMasters.pro?</h2>
+
+            <p>
+                Explore the opportunity to make CricketMasters.pro
+                the digital identity behind your next cricket-related
+                business or venture.
+
+                Contact us to confirm asset availability,
+                request the acquisition documentation portfolio
+                and discuss the domain transfer process.
+            </p>
+
+            <a
+                class="button"
+                href="mailto:ideagigs@gmail.com?subject=Acquisition%20Inquiry%3A%20CricketMasters.pro"
+            >
+                Initiate Acquisition Inquiry
+            </a>
+
+            <div class="contact-note">
+                Direct inquiries:
+                ideagigs@gmail.com
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- DISCLAIMER -->
+
+    <div class="container">
+
+        <div class="disclaimer">
+            CricketMasters.pro is offered as a domain name
+            acquisition opportunity, not an operating business.
+            No existing website, traffic, audience, customer base,
+            revenue, software or registered trademarks are included
+            unless separately confirmed in writing.
+
+            Commercial applications described are potential
+            opportunities and do not represent verified demand
+            or guaranteed financial outcomes. The asking price
+            is not an independently verified market valuation.
+            Ownership and transfer eligibility are subject to
+            verification before transaction.
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <strong>IDEAGIGS</strong>
+        Simple Ideas. Smart AI.
+    </footer>
+
 </body>
 </html>
